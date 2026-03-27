@@ -1,5 +1,5 @@
 # 💫 About Me:
-A fresh graduate with a strong foundation in web development, specializing in creating dynamic and responsive information systems. Experienced in developing user-centric web applications with a focus on seamless UI/UX design. Proficient in Kotlin, JavaScript, TypeScript, React, Vue, Node.js,and other programming languages, with hands-on experience building scalable and maintainable solutions through academic projects and part-time roles. Certified in key web technologies, and eager to apply technical skills to drive innovative digital solutions in a professional environment.
+A 2024 graduate with a strong foundation in web development, specializing in creating dynamic and responsive information systems. Experienced in developing user-centric web applications with a focus on seamless UI/UX design. Proficient in Kotlin, JavaScript, TypeScript, React, Vue, Node.js,and other programming languages, with hands-on experience building scalable and maintainable solutions through academic projects and part-time roles. Certified in key web technologies, and eager to apply technical skills to drive innovative digital solutions in a professional environment.
 
 
 ## 🌐 Socials:
