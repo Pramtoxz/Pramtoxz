@@ -20,3 +20,10 @@ Building internal tooling, mobile apps, and messaging APIs.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pramuditometra/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://instagram.com/pramuditometra)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pramuditometra@gmail.com)
+
+
+![Contribution Graph](https://ghchart.rshah.org/216e39/Pramtoxz)
+
+#### Stats
+
+![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Pramtoxz&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true)
