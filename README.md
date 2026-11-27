@@ -23,6 +23,4 @@ Building internal tooling, mobile apps, and messaging APIs.
 
 #### Contributions & Stats
 
-![Contribution Graph](https://github-contributions-api.deno.dev/Pramtoxz.svg?scheme=green&no-total=true&no-legend=true)
-
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Pramtoxz&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true)
+![GitHub Metrics](./github-metrics.svg)
