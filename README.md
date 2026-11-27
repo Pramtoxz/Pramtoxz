@@ -1,6 +1,6 @@
 ### Pramudito Metra
 
-Fullstack & mobile developer - Laravel, TypeScript, React Native, Flutter.  
+Fullstack & mobile developer - Laravel, TypeScript, React Native CLI, React Native Expo.  
 Building internal tooling, mobile apps, and messaging APIs.
 
 #### Tech Stack
@@ -11,7 +11,7 @@ Building internal tooling, mobile apps, and messaging APIs.
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 ![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
 
 #### Links
